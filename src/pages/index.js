@@ -72,7 +72,7 @@ export default function Home() {
               <span>Advanced Electronics</span>
             </h2>
             <p className={`${inter.className} text-center`}>
-              Thermal management for 2D and 3D integrated circuits using&nbsp;microchannels.
+              Advanced semiconductor packaging, electronics cooling, and thermal-fluid optimization.
             </p>
           </Link>
 
@@ -92,7 +92,7 @@ export default function Home() {
               <span>Physics Fundamentals</span>
             </h2>
             <p className={`${inter.className} text-center`}>
-              Studying deformable particle dynamics, Molecular Dynamics, and Quantum Mechanics.
+              Multiscale physics spanning quantum, molecular, mesoscale, and continuum phenomena.
             </p>
           </Link>
 
