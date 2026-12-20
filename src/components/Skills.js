@@ -4,316 +4,490 @@ import AnimatedText from './AnimatedText'
 
 const skillsData = [
   {
-    pillar: "Advanced Electronics",
-    desktopPosition: { x: "-26vw", y: "-16vw" },
-    categories: [
+    "pillar": "Advanced Electronics",
+    "categories": [
       {
-        name: "Near-Source Cooling",
-        x: "-180px",
-        y: "-80px",
-        subSkills: [
-          { name: "Microchannel Heat Sinks & Cold Plates", x: "4px", y: "-100px" },
-          { name: "Near-Junction Cooling", x: "34px", y: "-69px" },
-          { name: "High-Heat-Flux (HHF) Design", x: "4px", y: "-38px" },
-          { name: "Hotspot Mitigation", x: "34px", y: "46px" },
-          { name: "Thermal-Hydraulic Trade-offs", x: "4px", y: "77px" }
+        "name": "Near-Source Cooling",
+        "subSkills": [
+          {
+            "name": "Microchannel Heat Sinks & Cold Plates"
+          },
+          {
+            "name": "Near-Junction Cooling"
+          },
+          {
+            "name": "High-Heat-Flux (HHF) Design"
+          },
+          {
+            "name": "Hotspot Mitigation"
+          },
+          {
+            "name": "Thermal-Hydraulic Trade-offs"
+          }
         ]
       },
       {
-        name: "Adaptive & Optimal Design",
-        x: "80px",
-        y: "-160px",
-        subSkills: [
-          { name: "ThermoMechanoSensing (TMS)", x: "-64px", y: "-131px" },
-          { name: "Morphing Microsurfaces", x: "-34px", y: "-100px" },
-          { name: "Field-Aware Sensing & Actuation", x: "-64px", y: "-69px" },
-          { name: "PID-Based Adaptive Control", x: "-34px", y: "-38px" },
-          { name: "Topology Optimization (AminTopo)", x: "-64px", y: "46px" },
-          { name: "Adjoint Sensitivities & MMA", x: "-34px", y: "77px" },
-          { name: "Multiobjective Pareto Optimization", x: "-64px", y: "108px" }
+        "name": "Adaptive & Optimal Design",
+        "subSkills": [
+          {
+            "name": "ThermoMechanoSensing (TMS)"
+          },
+          {
+            "name": "Morphing Microsurfaces"
+          },
+          {
+            "name": "Field-Aware Sensing & Actuation"
+          },
+          {
+            "name": "PID-Based Adaptive Control"
+          },
+          {
+            "name": "Topology Optimization (AminTopo)"
+          },
+          {
+            "name": "Adjoint Sensitivities & MMA"
+          },
+          {
+            "name": "Multiobjective Pareto Optimization"
+          }
         ]
       },
       {
-        name: "Packaging & Reliability",
-        x: "-40px",
-        y: "140px",
-        subSkills: [
-          { name: "2.5D / 3D-IC Packaging & Chiplets", x: "-64px", y: "-131px" },
-          { name: "Semiconductor Assembly Modeling", x: "-34px", y: "-100px" },
-          { name: "Microgap Capillary-Driven Flow", x: "-64px", y: "-69px" },
-          { name: "Epoxy Dispensing & Testing", x: "-34px", y: "-38px" },
-          { name: "Interface Stress & Warpage", x: "-64px", y: "46px" },
-          { name: "Fit & Tolerance Analysis", x: "-34px", y: "77px" },
-          { name: "JEDEC Thermal Metrics (θJA/θJC)", x: "-64px", y: "108px" }
+        "name": "Packaging & Reliability",
+        "subSkills": [
+          {
+            "name": "2.5D / 3D-IC Packaging & Chiplets"
+          },
+          {
+            "name": "Semiconductor Assembly Modeling"
+          },
+          {
+            "name": "Microgap Capillary-Driven Flow"
+          },
+          {
+            "name": "Epoxy Dispensing & Testing"
+          },
+          {
+            "name": "Interface Stress & Warpage"
+          },
+          {
+            "name": "Fit & Tolerance Analysis"
+          },
+          {
+            "name": "JEDEC Thermal Metrics (θJA/θJC)"
+          }
         ]
       },
       {
-        name: "Engineering Design & V&V",
-        x: "-220px",
-        y: "60px",
-        subSkills: [
-          { name: "CAD (SolidWorks, CATIA, AutoCAD)", x: "4px", y: "-100px" },
-          { name: "Prototyping, Drafting & Fabrication", x: "34px", y: "-69px" },
-          { name: "DFM & Design of Experiments", x: "4px", y: "-38px" },
-          { name: "DAQ & Instrumentation", x: "34px", y: "46px" },
-          { name: "Simulation-to-Test Correlation", x: "4px", y: "77px" },
-          { name: "Feasibility & Root-Cause Analysis", x: "34px", y: "108px" }
+        "name": "Engineering Design & V&V",
+        "subSkills": [
+          {
+            "name": "CAD (SolidWorks, CATIA, AutoCAD)"
+          },
+          {
+            "name": "Prototyping, Drafting & Fabrication"
+          },
+          {
+            "name": "DFM & Design of Experiments"
+          },
+          {
+            "name": "DAQ & Instrumentation"
+          },
+          {
+            "name": "Simulation-to-Test Correlation"
+          },
+          {
+            "name": "Feasibility & Root-Cause Analysis"
+          }
         ]
       }
     ]
   },
   {
-    pillar: "Energy and Sustainability",
-    desktopPosition: { x: "26vw", y: "-16vw" },
-    categories: [
+    "pillar": "Energy and Sustainability",
+    "categories": [
       {
-        name: "Datacenter Infrastructure",
-        x: "-140px",
-        y: "-140px",
-        subSkills: [
-          { name: "Air Cooling (CRAC/CRAH)", x: "-96px", y: "-100px" },
-          { name: "Liquid Cooling (DLC/DRC/Immersion)", x: "-66px", y: "-69px" },
-          { name: "Rear-Door Heat Exchangers", x: "-96px", y: "-38px" },
-          { name: "Hot/Cold Aisle Containment", x: "-66px", y: "46px" },
-          { name: "Rack-to-Facility Integration", x: "-96px", y: "77px" },
-          { name: "Heat Pipes & Vapor Chambers", x: "-66px", y: "108px" }
+        "name": "Datacenter Infrastructure",
+        "subSkills": [
+          {
+            "name": "Air Cooling (CRAC/CRAH)"
+          },
+          {
+            "name": "Liquid Cooling (DLC/DRC/Immersion)"
+          },
+          {
+            "name": "Rear-Door Heat Exchangers"
+          },
+          {
+            "name": "Hot/Cold Aisle Containment"
+          },
+          {
+            "name": "Rack-to-Facility Integration"
+          },
+          {
+            "name": "Heat Pipes & Vapor Chambers"
+          }
         ]
       },
       {
-        name: "Performance Metrics & KPIs",
-        x: "140px",
-        y: "-40px",
-        subSkills: [
-          { name: "PUE (Power Usage Effectiveness)", x: "-184px", y: "-69px" },
-          { name: "WUE (Water Usage Effectiveness)", x: "-154px", y: "-38px" },
-          { name: "CUE (Carbon Usage Effectiveness)", x: "-184px", y: "46px" },
-          { name: "Energy Use Intensity (EUI) Reduction", x: "-154px", y: "77px" }
+        "name": "Performance Metrics & KPIs",
+        "subSkills": [
+          {
+            "name": "PUE (Power Usage Effectiveness)"
+          },
+          {
+            "name": "WUE (Water Usage Effectiveness)"
+          },
+          {
+            "name": "CUE (Carbon Usage Effectiveness)"
+          },
+          {
+            "name": "Energy Use Intensity (EUI) Reduction"
+          }
         ]
       },
       {
-        name: "HVAC & Plant Systems",
-        x: "-20px",
-        y: "160px",
-        subSkills: [
-          { name: "Chillers & Cooling Towers", x: "-96px", y: "-100px" },
-          { name: "Central Plant & HVAC Optimization", x: "-66px", y: "-69px" },
-          { name: "Continuous Commissioning (CC)", x: "-96px", y: "-38px" },
-          { name: "Economizer / Free Cooling", x: "-66px", y: "46px" },
-          { name: "Field Testing & Thermal Validation", x: "-96px", y: "77px" }
+        "name": "HVAC & Plant Systems",
+        "subSkills": [
+          {
+            "name": "Chillers & Cooling Towers"
+          },
+          {
+            "name": "Central Plant & HVAC Optimization"
+          },
+          {
+            "name": "Continuous Commissioning (CC)"
+          },
+          {
+            "name": "Economizer / Free Cooling"
+          },
+          {
+            "name": "Field Testing & Thermal Validation"
+          }
         ]
       },
       {
-        name: "Analysis Software",
-        x: "200px",
-        y: "100px",
-        subSkills: [
-          { name: "EnergyPlus", x: "-184px", y: "-69px" },
-          { name: "Engineering Equation Solver (EES)", x: "-154px", y: "-38px" },
-          { name: "NIST REFPROP", x: "-184px", y: "46px" },
-          { name: "WinAM", x: "-154px", y: "77px" }
+        "name": "Analysis Software",
+        "subSkills": [
+          {
+            "name": "EnergyPlus"
+          },
+          {
+            "name": "Engineering Equation Solver (EES)"
+          },
+          {
+            "name": "NIST REFPROP"
+          },
+          {
+            "name": "WinAM"
+          }
         ]
       }
     ]
   },
   {
-    pillar: "Physics Fundamentals",
-    desktopPosition: { x: "-26vw", y: "16vw" },
-    categories: [
+    "pillar": "Physics Fundamentals",
+    "categories": [
       {
-        name: "Fluid Dynamics & Multiphase",
-        x: "-160px",
-        y: "80px",
-        subSkills: [
-          { name: "Bubble Collapse & Re-entrant Jets", x: "4px", y: "-131px" },
-          { name: "Rayleigh-Plesset Analysis", x: "34px", y: "-100px" },
-          { name: "Non-Spherical Particle Rheology", x: "4px", y: "-69px" },
-          { name: "Multiphase Flow & Boiling", x: "34px", y: "-38px" },
-          { name: "CFD, CHT & FSI", x: "4px", y: "46px" },
-          { name: "Level-Set Tracking & ALE", x: "34px", y: "77px" },
-          { name: "AMR / ATA", x: "4px", y: "108px" }
+        "name": "Fluid Dynamics & Multiphase",
+        "subSkills": [
+          {
+            "name": "Bubble Collapse & Re-entrant Jets"
+          },
+          {
+            "name": "Rayleigh-Plesset Analysis"
+          },
+          {
+            "name": "Non-Spherical Particle Rheology"
+          },
+          {
+            "name": "Multiphase Flow & Boiling"
+          },
+          {
+            "name": "CFD, CHT & FSI"
+          },
+          {
+            "name": "Level-Set Tracking & ALE"
+          },
+          {
+            "name": "AMR / ATA"
+          }
         ]
       },
       {
-        name: "Multiscale Physics",
-        x: "80px",
-        y: "150px",
-        subSkills: [
-          { name: "MD (LAMMPS)", x: "-64px", y: "-131px" },
-          { name: "DFT (Gaussian16, Quantum ESPRESSO)", x: "-34px", y: "-100px" },
-          { name: "LBM (Palabos, UT-LBM)", x: "-64px", y: "-69px" },
-          { name: "Surface Evolver & Energy Minimization", x: "-34px", y: "-38px" },
-          { name: "Knudsen Number & Continuum Validity", x: "-64px", y: "46px" },
-          { name: "Interfacial Transport & Adsorption", x: "-34px", y: "77px" },
-          { name: "Molecular Energetics & Vibrations", x: "-64px", y: "108px" },
-          { name: "OVITO & VESTA", x: "-34px", y: "139px" }
+        "name": "Multiscale Physics",
+        "subSkills": [
+          {
+            "name": "MD (LAMMPS)"
+          },
+          {
+            "name": "DFT (Gaussian16, Quantum ESPRESSO)"
+          },
+          {
+            "name": "LBM (Palabos, UT-LBM)"
+          },
+          {
+            "name": "Surface Evolver & Energy Minimization"
+          },
+          {
+            "name": "Knudsen Number & Continuum Validity"
+          },
+          {
+            "name": "Interfacial Transport & Adsorption"
+          },
+          {
+            "name": "Molecular Energetics & Vibrations"
+          },
+          {
+            "name": "OVITO & VESTA"
+          }
         ]
       },
       {
-        name: "Numerical Methods & Tools",
-        x: "-40px",
-        y: "-160px",
-        subSkills: [
-          { name: "OpenFOAM & COMSOL", x: "-64px", y: "-131px" },
-          { name: "ANSYS Fluent / Icepak / Mechanical", x: "-34px", y: "-100px" },
-          { name: "FEniCSx / DOLFINx", x: "-64px", y: "-69px" },
-          { name: "Custom Solvers & UDF/UDE", x: "-34px", y: "-38px" },
-          { name: "Gmsh / Ansys Mesh / ICEM", x: "-64px", y: "46px" },
-          { name: "ParaView & Tecplot", x: "-34px", y: "77px" },
-          { name: "SpaceClaim & DesignModeler", x: "-64px", y: "108px" }
+        "name": "Numerical Methods & Tools",
+        "subSkills": [
+          {
+            "name": "OpenFOAM & COMSOL"
+          },
+          {
+            "name": "ANSYS Fluent / Icepak / Mechanical"
+          },
+          {
+            "name": "FEniCSx / DOLFINx"
+          },
+          {
+            "name": "Custom Solvers & UDF/UDE"
+          },
+          {
+            "name": "Gmsh / Ansys Mesh / ICEM"
+          },
+          {
+            "name": "ParaView & Tecplot"
+          },
+          {
+            "name": "SpaceClaim & DesignModeler"
+          }
         ]
       },
       {
-        name: "Thermodynamics & Combustion",
-        x: "-240px",
-        y: "-40px",
-        subSkills: [
-          { name: "Microscale Thermodynamics", x: "4px", y: "-100px" },
-          { name: "Analytical Transient Heat Conduction", x: "34px", y: "-69px" },
-          { name: "Evolving-Domain Heat Transfer", x: "4px", y: "-38px" },
-          { name: "Analytical & Integral ROMs", x: "34px", y: "46px" },
-          { name: "Catalytic Micro-Combustion", x: "4px", y: "77px" },
-          { name: "Porous Media Transport", x: "34px", y: "108px" }
+        "name": "Thermodynamics & Combustion",
+        "subSkills": [
+          {
+            "name": "Microscale Thermodynamics"
+          },
+          {
+            "name": "Analytical Transient Heat Conduction"
+          },
+          {
+            "name": "Evolving-Domain Heat Transfer"
+          },
+          {
+            "name": "Analytical & Integral ROMs"
+          },
+          {
+            "name": "Catalytic Micro-Combustion"
+          },
+          {
+            "name": "Porous Media Transport"
+          }
         ]
       }
     ]
   },
   {
-    pillar: "Machine Learning and AI",
-    desktopPosition: { x: "26vw", y: "16vw" },
-    categories: [
+    "pillar": "Machine Learning and AI",
+    "categories": [
       {
-        name: "Scientific Computing & AI",
-        x: "-140px",
-        y: "100px",
-        subSkills: [
-          { name: "Physics-Informed Neural Networks (PINNs)", x: "-96px", y: "-100px" },
-          { name: "Surrogate / Reduced-Order Models", x: "-66px", y: "-69px" },
-          { name: "Uncertainty & Sensitivity Analysis", x: "-96px", y: "-38px" },
-          { name: "Bayesian Inference", x: "-66px", y: "46px" },
-          { name: "Monte Carlo Simulations", x: "-96px", y: "77px" },
-          { name: "FFT & Wavelet Analysis", x: "-66px", y: "108px" }
+        "name": "Scientific Computing & AI",
+        "subSkills": [
+          {
+            "name": "Physics-Informed Neural Networks (PINNs)"
+          },
+          {
+            "name": "Surrogate / Reduced-Order Models"
+          },
+          {
+            "name": "Uncertainty & Sensitivity Analysis"
+          },
+          {
+            "name": "Bayesian Inference"
+          },
+          {
+            "name": "Monte Carlo Simulations"
+          },
+          {
+            "name": "FFT & Wavelet Analysis"
+          }
         ]
       },
       {
-        name: "Data Analytics",
-        x: "140px",
-        y: "40px",
-        subSkills: [
-          { name: "Fault Detection & Diagnosis (FDD)", x: "-184px", y: "-69px" },
-          { name: "Ensemble Regression Models", x: "-154px", y: "-38px" },
-          { name: "Time-Series Prediction (LSTM)", x: "-184px", y: "46px" },
-          { name: "Mission-Critical Data Analytics", x: "-154px", y: "77px" }
+        "name": "Data Analytics",
+        "subSkills": [
+          {
+            "name": "Fault Detection & Diagnosis (FDD)"
+          },
+          {
+            "name": "Ensemble Regression Models"
+          },
+          {
+            "name": "Time-Series Prediction (LSTM)"
+          },
+          {
+            "name": "Mission-Critical Data Analytics"
+          }
         ]
       },
       {
-        name: "Quantum Computing",
-        x: "40px",
-        y: "-160px",
-        subSkills: [
-          { name: "Quantum Algorithms (Grover’s, Shor’s)", x: "-96px", y: "-69px" },
-          { name: "Network Flow Optimization", x: "-66px", y: "-38px" },
-          { name: "Qiskit", x: "-96px", y: "46px" }
+        "name": "Quantum Computing",
+        "subSkills": [
+          {
+            "name": "Quantum Algorithms (Grover’s, Shor’s)"
+          },
+          {
+            "name": "Network Flow Optimization"
+          },
+          {
+            "name": "Qiskit"
+          }
         ]
       },
       {
-        name: "Programming & HPC",
-        x: "220px",
-        y: "120px",
-        subSkills: [
-          { name: "Python, MATLAB & Simulink", x: "-184px", y: "-100px" },
-          { name: "C++ / Julia / R", x: "-154px", y: "-69px" },
-          { name: "PETSc & MPI", x: "-184px", y: "-38px" },
-          { name: "JAX & Automatic Differentiation", x: "-154px", y: "46px" },
-          { name: "Git / GitHub & Shell/Bash", x: "-184px", y: "77px" },
-          { name: "HPC & Workflow Automation", x: "-154px", y: "108px" }
+        "name": "Programming & HPC",
+        "subSkills": [
+          {
+            "name": "Python, MATLAB & Simulink"
+          },
+          {
+            "name": "C++ / Julia / R"
+          },
+          {
+            "name": "PETSc & MPI"
+          },
+          {
+            "name": "JAX & Automatic Differentiation"
+          },
+          {
+            "name": "Git / GitHub & Shell/Bash"
+          },
+          {
+            "name": "HPC & Workflow Automation"
+          }
         ]
       }
     ]
   }
 ]
 
-const Level3Skill = ({ name, x, y }) => (
+const Level3Skill = ({ name }) => (
   <motion.div
-    initial={{ opacity: 0, scale: 0 }}
+    initial={{ opacity: 0, scale: 0.92 }}
     animate={{ opacity: 1, scale: 1 }}
-    exit={{ opacity: 0, scale: 0 }}
-    className='absolute flex items-center justify-center rounded-full font-bold bg-red-600 text-white py-1.5 px-3 text-[11px] shadow-lg whitespace-nowrap z-30'
-    style={{ left: x, top: y }}
+    transition={{ duration: 0.18 }}
+    data-skill-label
+    className='flex min-w-0 max-w-full items-center justify-center rounded-full bg-red-600 px-3 py-1.5 text-center text-[11px] font-bold leading-tight text-white shadow-lg break-words'
   >
     {name}
   </motion.div>
 )
 
-const Level2Skill = ({ name, x, y, subSkills = [] }) => {
-  const [isHovered, setIsHovered] = useState(false)
+const Level2Skill = ({ name, active, onSelect }) => (
+  <motion.button
+    type="button"
+    initial={{ opacity: 0, scale: 0.92 }}
+    animate={{ opacity: 1, scale: 1 }}
+    transition={{ duration: 0.18 }}
+    onMouseEnter={onSelect}
+    onFocus={onSelect}
+    onClick={onSelect}
+    aria-expanded={active}
+    data-skill-category
+    className='relative z-20 flex min-w-0 max-w-full items-center justify-center rounded-full bg-blue-600 px-3 py-2 text-center text-xs font-bold leading-tight text-white shadow-xl cursor-pointer break-words focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2'
+  >
+    {name}
+  </motion.button>
+)
 
-  return (
-    <motion.div
-      onHoverStart={() => setIsHovered(true)}
-      onHoverEnd={() => setIsHovered(false)}
-      className='absolute flex items-center justify-center rounded-full font-bold bg-blue-600 text-white py-2.5 px-4 text-xs shadow-xl cursor-pointer z-20 whitespace-nowrap'
-      style={{ left: x, top: y }}
-    >
-      {name}
+const Pillar = ({ name, categories }) => {
+  const [expanded, setExpanded] = useState(false)
+  const [active, setActive] = useState(null)
 
-      <AnimatePresence>
-        {isHovered && (
-          <>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="absolute w-[320px] h-[320px] rounded-full border-[3px] border-red-500/30 -z-10"
-              style={{
-                left: '50%',
-                top: '50%',
-                transform: 'translate(-50%, -50%)',
-                background: `repeating-radial-gradient(rgba(239, 68, 68, 0.12) 4px, transparent 8px, transparent 35px)`
-              }}
-            />
-            {subSkills.map((s, i) => <Level3Skill key={i} {...s} />)}
-          </>
-        )}
-      </AnimatePresence>
-    </motion.div>
+  const close = () => {
+    setExpanded(false)
+    setActive(null)
+  }
+
+  const categoryRow = (start) => (
+    <div className='relative z-20 grid w-full max-w-[540px] grid-cols-2 items-center gap-2 mx-auto'>
+      {expanded && categories.slice(start, start + 2).map((category, index) => (
+        <Level2Skill
+          key={category.name}
+          name={category.name}
+          active={active === start + index}
+          onSelect={() => setActive(start + index)}
+        />
+      ))}
+    </div>
   )
-}
 
-const Pillar = ({ name, x, y, children }) => {
-  const [isHovered, setIsHovered] = useState(false)
+  const skillRow = (top) => (
+    <div className={`relative z-30 flex min-h-0 w-full justify-center ${top ? 'items-end' : 'items-start'}`}>
+      {expanded && active !== null && (active < 2) === top && (
+        <div className='relative grid w-full max-w-[540px] grid-cols-2 gap-1.5'>
+          <div
+            aria-hidden="true"
+            className='pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[190px] w-[min(100%,320px)] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-red-500/30'
+            style={{ background: 'repeating-radial-gradient(rgba(239,68,68,0.12) 4px, transparent 8px, transparent 35px)' }}
+          />
+          {categories[active].subSkills.map((skill) => (
+            <Level3Skill key={skill.name} name={skill.name} />
+          ))}
+        </div>
+      )}
+    </div>
+  )
 
   return (
-    <motion.div
-      className='flex items-center justify-center rounded-full font-black bg-[rgb(var(--foreground-rgb))] text-[rgb(var(--background-start-rgb))] p-6 shadow-2xl cursor-pointer absolute z-10 whitespace-nowrap'
-      initial={{ x: 0, y: 0 }}
-      whileInView={{ x, y }}
-      onHoverStart={() => setIsHovered(true)}
-      onHoverEnd={() => setIsHovered(false)}
-      transition={{ duration: 1.2, ease: "easeOut" }}
-      viewport={{ once: true }}
+    <div
+      className='relative grid h-full w-full min-w-0 max-w-[580px] mx-auto grid-rows-[minmax(0,1fr)_44px_72px_44px_minmax(0,1fr)] gap-1.5 p-1'
+      onMouseEnter={() => setExpanded(true)}
+      onMouseLeave={(event) => {
+        if (!event.currentTarget.contains(document.activeElement)) close()
+      }}
+      onFocusCapture={() => setExpanded(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget) && !event.currentTarget.matches(':hover')) close()
+      }}
+      onKeyDown={(event) => { if (event.key === 'Escape') close() }}
     >
-      <span className="text-sm uppercase tracking-tighter">{name}</span>
-
-      <AnimatePresence>
-        {isHovered && (
-          <>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="absolute w-[500px] h-[500px] rounded-full border-[5px] border-blue-500/20 -z-10"
-              style={{
-                left: '50%',
-                top: '50%',
-                transform: 'translate(-50%, -50%)',
-                background: `repeating-radial-gradient(rgba(59, 130, 246, 0.08) 5px, transparent 10px, transparent 60px)`
-              }}
-            />
-            {children}
-          </>
-        )}
-      </AnimatePresence>
-    </motion.div>
+      {expanded && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          aria-hidden="true"
+          className='pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(100%,500px)] aspect-square rounded-full border-[5px] border-blue-500/20'
+          style={{ background: 'repeating-radial-gradient(rgba(59,130,246,0.08) 5px, transparent 10px, transparent 60px)' }}
+        />
+      )}
+      {skillRow(true)}
+      {categoryRow(0)}
+      <div className='relative z-20 flex items-center justify-center'>
+        <motion.button
+          type="button"
+          initial={{ opacity: 0, scale: 0.85 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          aria-expanded={expanded}
+          data-skill-pillar
+          onClick={() => setExpanded(true)}
+          className='flex items-center justify-center rounded-full font-black bg-[rgb(var(--foreground-rgb))] text-[rgb(var(--background-start-rgb))] px-5 py-6 shadow-2xl cursor-pointer text-center text-sm uppercase tracking-tighter focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2'
+        >
+          {name}
+        </motion.button>
+      </div>
+      {categoryRow(2)}
+      {skillRow(false)}
+    </div>
   )
 }
 
@@ -333,6 +507,7 @@ const MobileSkillGroup = ({ pillar, categories }) => {
             <button
               type="button"
               onClick={() => setOpenIndex(openIndex === index ? null : index)}
+              aria-expanded={openIndex === index}
               className='w-full text-left px-4 py-3 font-semibold bg-white dark:bg-zinc-800/70'
             >
               {category.name}
@@ -350,7 +525,7 @@ const MobileSkillGroup = ({ pillar, categories }) => {
                     {category.subSkills.map((skill) => (
                       <span
                         key={`${category.name}-${skill.name}`}
-                        className='inline-flex rounded-full bg-red-600 text-white text-xs sm:text-sm font-medium px-3 py-1.5'
+                        className='inline-flex min-w-0 max-w-full break-words rounded-full bg-red-600 text-white text-xs sm:text-sm font-medium px-3 py-1.5'
                       >
                         {skill.name}
                       </span>
@@ -386,7 +561,7 @@ const Skills = () => {
 
       {/* Desktop */}
       <div
-        className='hidden lg:flex w-full min-h-[820px] xl:min-h-[920px] relative items-center justify-center rounded-full'
+        className='hidden lg:flex w-full h-[1240px] xl:h-[1160px] relative items-center justify-center rounded-full'
         style={{
           background: `repeating-radial-gradient(rgba(var(--foreground-rgb), 0.15) 4px, transparent 8px, transparent 100px)`
         }}
@@ -395,24 +570,11 @@ const Skills = () => {
           PHYSICS
         </motion.div>
 
-        {skillsData.map((group) => (
-          <Pillar
-            key={group.pillar}
-            name={group.pillar}
-            x={group.desktopPosition.x}
-            y={group.desktopPosition.y}
-          >
-            {group.categories.map((category) => (
-              <Level2Skill
-                key={`${group.pillar}-${category.name}`}
-                name={category.name}
-                x={category.x}
-                y={category.y}
-                subSkills={category.subSkills}
-              />
-            ))}
-          </Pillar>
-        ))}
+        <div className='absolute inset-0 grid grid-cols-2 grid-rows-2 gap-x-16 gap-y-36'>
+          {skillsData.map((group) => (
+            <Pillar key={group.pillar} name={group.pillar} categories={group.categories} />
+          ))}
+        </div>
       </div>
     </div>
   )
