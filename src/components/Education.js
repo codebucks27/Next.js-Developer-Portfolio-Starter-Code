@@ -49,9 +49,9 @@ const Education = () => {
                 <ul className='w-full flex flex-col items-start justify-between ml-4'>
                     <Details 
                         type="Mechanical Engineering | Direct Ph.D." 
-                        time="May 2026 | GPA: 3.86/4.00"
+                        time="Dec. 2026 | GPA: 4.00/4.00"
                         place="Texas A&M University (College Station, TX, USA)"
-                        subInfo="Dissertation: Amorphous Micro-Channel Heat Sink with Adaptive Channel Structure To Dissipate Heat From High-Heat-Flux (HHF) Electronics"
+                        subInfo="Dissertation: ThermoMechanoSensing (TMS) for Morphing Microsurfaces: A CHT Framework with Sensing and Adaptive Channel Deformation."
                         info="Advisor: Prof. David Claridge. Key Coursework: Microscale Thermodynamics, Two-Phase Flow and Heat Transfer, Advanced Thermodynamics, Gas Dynamics."
                     />
 
