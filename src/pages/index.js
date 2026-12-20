@@ -33,18 +33,12 @@ export default function Home() {
           
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div>
-              <AnimatedText text="Bridging Physics with Intelligent Design" className='text-3xl'/>
+              <AnimatedText text="Multiscale Physics for Intelligent Design" className='text-3xl'/>
               <div className="w-full h-[4px] bg-zinc-600 mb-6 opacity-50"></div>
             </div>
 
             <p className={`${inter.className} text-medium opacity-80 max-w-xl leading-relaxed mb-2`}>
-              Driven by a passion for discovery, I specialize in developing fully coupled conjugate heat transfer (CHT)
-              models to solve next-generation cooling challenges in advanced electronics. 
-              Whether I am diving into Molecular Dynamics at the nanoscale or 
-              leveraging deep learning for fault detection, I strive to push the 
-              boundaries of what is possible in thermal science. I am always eager to 
-              learn, adapt, and apply new tools—from microchannel architectures to 
-              intelligent surfaces—to build a more efficient and sustainable future.
+              I am a mechanical engineering Ph.D. and former Intel research intern specializing in advanced semiconductor packaging, electronics cooling, and multiscale multiphysics modeling. My work spans quantum and molecular physics, mesoscale interfacial transport, and continuum thermal-fluid systems. By combining analytical and reduced-order modeling, high-fidelity simulations, experiments, and physics-informed machine learning, I develop predictive models and optimization tools for confined capillary flow, conjugate heat transfer, and adaptive thermal management.
             </p>
 
             <div className='flex items-center self-center md:self-start mt-2 gap-6'>
