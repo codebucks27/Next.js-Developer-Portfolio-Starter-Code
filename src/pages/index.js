@@ -107,11 +107,11 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="w-full mt-16">
+        <div className="w-full max-w-6xl mt-16">
           <Honors variant="featured" />
         </div>
 
-        <div className="w-full mt-16">
+        <div className="w-full max-w-6xl mt-16">
           <ServiceHighlights />
         </div>
       </main>
