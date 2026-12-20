@@ -12,22 +12,25 @@ const skillsData = [
         x: "-180px",
         y: "-80px",
         subSkills: [
-          { name: "Microchannel Heat Sinks", x: "-100px", y: "-50px" },
-          { name: "Microchannel Cold Plates", x: "40px", y: "-80px" },
-          { name: "Near-Junction Cooling", x: "80px", y: "40px" },
-          { name: "High-Heat-Flux (HHF) Design", x: "-50px", y: "80px" },
-          { name: "Hotspot Mitigation", x: "-140px", y: "20px" }
+          { name: "Microchannel Heat Sinks & Cold Plates", x: "4px", y: "-100px" },
+          { name: "Near-Junction Cooling", x: "34px", y: "-69px" },
+          { name: "High-Heat-Flux (HHF) Design", x: "4px", y: "-38px" },
+          { name: "Hotspot Mitigation", x: "34px", y: "46px" },
+          { name: "Thermal-Hydraulic Trade-offs", x: "4px", y: "77px" }
         ]
       },
       {
-        name: "Adaptive Thermal Systems",
+        name: "Adaptive & Optimal Design",
         x: "80px",
         y: "-160px",
         subSkills: [
-          { name: "ThermoMechanoSensing (TMS)", x: "0px", y: "-70px" },
-          { name: "Adaptive Channel Structures", x: "110px", y: "-20px" },
-          { name: "Field-Aware Sensing-to-Actuation", x: "60px", y: "60px" },
-          { name: "Real-time Geometry Modulation", x: "-100px", y: "30px" }
+          { name: "ThermoMechanoSensing (TMS)", x: "-64px", y: "-131px" },
+          { name: "Morphing Microsurfaces", x: "-34px", y: "-100px" },
+          { name: "Field-Aware Sensing & Actuation", x: "-64px", y: "-69px" },
+          { name: "PID-Based Adaptive Control", x: "-34px", y: "-38px" },
+          { name: "Topology Optimization (AminTopo)", x: "-64px", y: "46px" },
+          { name: "Adjoint Sensitivities & MMA", x: "-34px", y: "77px" },
+          { name: "Multiobjective Pareto Optimization", x: "-64px", y: "108px" }
         ]
       },
       {
@@ -35,11 +38,13 @@ const skillsData = [
         x: "-40px",
         y: "140px",
         subSkills: [
-          { name: "2.5D / 3D-IC Packaging", x: "-100px", y: "40px" },
-          { name: "Chiplet Arrays", x: "80px", y: "50px" },
-          { name: "Interface-Stress & Warpage", x: "0px", y: "90px" },
-          { name: "Tolerance & Fit Analysis", x: "-130px", y: "-20px" },
-          { name: "JEDEC Thermal Characterization (θJA/θJC)", x: "30px", y: "-70px" }
+          { name: "2.5D / 3D-IC Packaging & Chiplets", x: "-64px", y: "-131px" },
+          { name: "Semiconductor Assembly Modeling", x: "-34px", y: "-100px" },
+          { name: "Microgap Capillary-Driven Flow", x: "-64px", y: "-69px" },
+          { name: "Epoxy Dispensing & Testing", x: "-34px", y: "-38px" },
+          { name: "Interface Stress & Warpage", x: "-64px", y: "46px" },
+          { name: "Fit & Tolerance Analysis", x: "-34px", y: "77px" },
+          { name: "JEDEC Thermal Metrics (θJA/θJC)", x: "-64px", y: "108px" }
         ]
       },
       {
@@ -47,10 +52,12 @@ const skillsData = [
         x: "-220px",
         y: "60px",
         subSkills: [
-          { name: "CAD Design (SolidWorks, CATIA, AutoCAD)", x: "-80px", y: "-60px" },
-          { name: "Prototype Build & Assembly", x: "60px", y: "70px" },
-          { name: "Design for Manufacturability (DFM)", x: "80px", y: "-20px" },
-          { name: "Design of Experiments (DoE)", x: "-110px", y: "30px" }
+          { name: "CAD (SolidWorks, CATIA, AutoCAD)", x: "4px", y: "-100px" },
+          { name: "Prototyping, Drafting & Fabrication", x: "34px", y: "-69px" },
+          { name: "DFM & Design of Experiments", x: "4px", y: "-38px" },
+          { name: "DAQ & Instrumentation", x: "34px", y: "46px" },
+          { name: "Simulation-to-Test Correlation", x: "4px", y: "77px" },
+          { name: "Feasibility & Root-Cause Analysis", x: "34px", y: "108px" }
         ]
       }
     ]
@@ -64,11 +71,12 @@ const skillsData = [
         x: "-140px",
         y: "-140px",
         subSkills: [
-          { name: "Air-Cooled Systems (CRAC/CRAH)", x: "-70px", y: "-60px" },
-          { name: "Liquid Cooling (DLC/DRC/Immersion)", x: "80px", y: "-50px" },
-          { name: "Rear-Door Heat Exchangers", x: "90px", y: "30px" },
-          { name: "Containment (Cold/Hot Aisle)", x: "-30px", y: "80px" },
-          { name: "Rack/Server-to-Facility Integration", x: "-130px", y: "20px" }
+          { name: "Air Cooling (CRAC/CRAH)", x: "-96px", y: "-100px" },
+          { name: "Liquid Cooling (DLC/DRC/Immersion)", x: "-66px", y: "-69px" },
+          { name: "Rear-Door Heat Exchangers", x: "-96px", y: "-38px" },
+          { name: "Hot/Cold Aisle Containment", x: "-66px", y: "46px" },
+          { name: "Rack-to-Facility Integration", x: "-96px", y: "77px" },
+          { name: "Heat Pipes & Vapor Chambers", x: "-66px", y: "108px" }
         ]
       },
       {
@@ -76,10 +84,10 @@ const skillsData = [
         x: "140px",
         y: "-40px",
         subSkills: [
-          { name: "PUE (Power Usage Effectiveness)", x: "30px", y: "-80px" },
-          { name: "WUE (Water Usage Effectiveness)", x: "110px", y: "0px" },
-          { name: "CUE (Carbon Usage Effectiveness)", x: "50px", y: "70px" },
-          { name: "Energy Use Intensity (EUI) Reduction", x: "-90px", y: "40px" }
+          { name: "PUE (Power Usage Effectiveness)", x: "-184px", y: "-69px" },
+          { name: "WUE (Water Usage Effectiveness)", x: "-154px", y: "-38px" },
+          { name: "CUE (Carbon Usage Effectiveness)", x: "-184px", y: "46px" },
+          { name: "Energy Use Intensity (EUI) Reduction", x: "-154px", y: "77px" }
         ]
       },
       {
@@ -87,10 +95,11 @@ const skillsData = [
         x: "-20px",
         y: "160px",
         subSkills: [
-          { name: "Chillers & Cooling Towers", x: "-80px", y: "40px" },
-          { name: "Central Plant Optimization", x: "90px", y: "40px" },
-          { name: "Continuous Commissioning (CC)", x: "20px", y: "90px" },
-          { name: "Economizer / Free Cooling", x: "-40px", y: "-80px" }
+          { name: "Chillers & Cooling Towers", x: "-96px", y: "-100px" },
+          { name: "Central Plant & HVAC Optimization", x: "-66px", y: "-69px" },
+          { name: "Continuous Commissioning (CC)", x: "-96px", y: "-38px" },
+          { name: "Economizer / Free Cooling", x: "-66px", y: "46px" },
+          { name: "Field Testing & Thermal Validation", x: "-96px", y: "77px" }
         ]
       },
       {
@@ -98,10 +107,10 @@ const skillsData = [
         x: "200px",
         y: "100px",
         subSkills: [
-          { name: "EnergyPlus", x: "-50px", y: "70px" },
-          { name: "Engineering Equation Solver (EES)", x: "80px", y: "10px" },
-          { name: "NIST REFPROP", x: "10px", y: "-60px" },
-          { name: "WinAM", x: "-90px", y: "-10px" }
+          { name: "EnergyPlus", x: "-184px", y: "-69px" },
+          { name: "Engineering Equation Solver (EES)", x: "-154px", y: "-38px" },
+          { name: "NIST REFPROP", x: "-184px", y: "46px" },
+          { name: "WinAM", x: "-154px", y: "77px" }
         ]
       }
     ]
@@ -115,23 +124,28 @@ const skillsData = [
         x: "-160px",
         y: "80px",
         subSkills: [
-          { name: "Bubble Growth & Collapse", x: "-100px", y: "30px" },
-          { name: "Re-entrant Jet Formation", x: "40px", y: "80px" },
-          { name: "Rayleigh-Plesset Analysis", x: "90px", y: "-30px" },
-          { name: "Rheology of Non-Spherical Particles", x: "-30px", y: "-80px" },
-          { name: "Conjugate Heat Transfer (CHT)", x: "-130px", y: "-20px" },
-          { name: "Fluid-Structure Interaction (FSI)", x: "60px", y: "40px" }
+          { name: "Bubble Collapse & Re-entrant Jets", x: "4px", y: "-131px" },
+          { name: "Rayleigh-Plesset Analysis", x: "34px", y: "-100px" },
+          { name: "Non-Spherical Particle Rheology", x: "4px", y: "-69px" },
+          { name: "Multiphase Flow & Boiling", x: "34px", y: "-38px" },
+          { name: "CFD, CHT & FSI", x: "4px", y: "46px" },
+          { name: "Level-Set Tracking & ALE", x: "34px", y: "77px" },
+          { name: "AMR / ATA", x: "4px", y: "108px" }
         ]
       },
       {
-        name: "Multiscale & Molecular Simulation",
+        name: "Multiscale Physics",
         x: "80px",
         y: "150px",
         subSkills: [
-          { name: "Molecular Dynamics (LAMMPS)", x: "0px", y: "80px" },
-          { name: "Density Functional Theory (Gaussian16)", x: "110px", y: "20px" },
-          { name: "Interfacial Interaction Modeling", x: "50px", y: "-70px" },
-          { name: "Phonon/Vibration Analysis", x: "-100px", y: "-10px" }
+          { name: "MD (LAMMPS)", x: "-64px", y: "-131px" },
+          { name: "DFT (Gaussian16, Quantum ESPRESSO)", x: "-34px", y: "-100px" },
+          { name: "LBM (Palabos, UT-LBM)", x: "-64px", y: "-69px" },
+          { name: "Surface Evolver & Energy Minimization", x: "-34px", y: "-38px" },
+          { name: "Knudsen Number & Continuum Validity", x: "-64px", y: "46px" },
+          { name: "Interfacial Transport & Adsorption", x: "-34px", y: "77px" },
+          { name: "Molecular Energetics & Vibrations", x: "-64px", y: "108px" },
+          { name: "OVITO & VESTA", x: "-34px", y: "139px" }
         ]
       },
       {
@@ -139,11 +153,13 @@ const skillsData = [
         x: "-40px",
         y: "-160px",
         subSkills: [
-          { name: "OpenFOAM", x: "-80px", y: "-40px" },
-          { name: "ANSYS (Fluent, Icepak, Mechanical)", x: "90px", y: "-40px" },
-          { name: "COMSOL Multiphysics", x: "80px", y: "50px" },
-          { name: "MATLAB / Simulink", x: "-30px", y: "90px" },
-          { name: "High-Performance Computing (HPC) Workflows", x: "-120px", y: "30px" }
+          { name: "OpenFOAM & COMSOL", x: "-64px", y: "-131px" },
+          { name: "ANSYS Fluent / Icepak / Mechanical", x: "-34px", y: "-100px" },
+          { name: "FEniCSx / DOLFINx", x: "-64px", y: "-69px" },
+          { name: "Custom Solvers & UDF/UDE", x: "-34px", y: "-38px" },
+          { name: "Gmsh / Ansys Mesh / ICEM", x: "-64px", y: "46px" },
+          { name: "ParaView & Tecplot", x: "-34px", y: "77px" },
+          { name: "SpaceClaim & DesignModeler", x: "-64px", y: "108px" }
         ]
       },
       {
@@ -151,9 +167,12 @@ const skillsData = [
         x: "-240px",
         y: "-40px",
         subSkills: [
-          { name: "Microscale Thermodynamics", x: "-70px", y: "-60px" },
-          { name: "Two-Phase Flow & Boiling", x: "60px", y: "70px" },
-          { name: "Catalytic Micro-Combustion", x: "80px", y: "-10px" }
+          { name: "Microscale Thermodynamics", x: "4px", y: "-100px" },
+          { name: "Analytical Transient Heat Conduction", x: "34px", y: "-69px" },
+          { name: "Evolving-Domain Heat Transfer", x: "4px", y: "-38px" },
+          { name: "Analytical & Integral ROMs", x: "34px", y: "46px" },
+          { name: "Catalytic Micro-Combustion", x: "4px", y: "77px" },
+          { name: "Porous Media Transport", x: "34px", y: "108px" }
         ]
       }
     ]
@@ -167,11 +186,12 @@ const skillsData = [
         x: "-140px",
         y: "100px",
         subSkills: [
-          { name: "Physics-Informed Neural Networks (PINNs)", x: "-100px", y: "30px" },
-          { name: "Surrogate / Reduced-Order Modeling (ROM)", x: "40px", y: "80px" },
-          { name: "Uncertainty & Sensitivity Analysis", x: "90px", y: "-20px" },
-          { name: "Bayesian Inference", x: "-40px", y: "-80px" },
-          { name: "Monte Carlo Simulations", x: "-130px", y: "-20px" }
+          { name: "Physics-Informed Neural Networks (PINNs)", x: "-96px", y: "-100px" },
+          { name: "Surrogate / Reduced-Order Models", x: "-66px", y: "-69px" },
+          { name: "Uncertainty & Sensitivity Analysis", x: "-96px", y: "-38px" },
+          { name: "Bayesian Inference", x: "-66px", y: "46px" },
+          { name: "Monte Carlo Simulations", x: "-96px", y: "77px" },
+          { name: "FFT & Wavelet Analysis", x: "-66px", y: "108px" }
         ]
       },
       {
@@ -179,10 +199,10 @@ const skillsData = [
         x: "140px",
         y: "40px",
         subSkills: [
-          { name: "Fault Detection & Diagnosis (FDD)", x: "40px", y: "-70px" },
-          { name: "Ensemble Regression Models", x: "90px", y: "20px" },
-          { name: "Time-Series Prediction (LSTM)", x: "-20px", y: "80px" },
-          { name: "Trend-Based Mission-Critical Analytics", x: "-120px", y: "-10px" }
+          { name: "Fault Detection & Diagnosis (FDD)", x: "-184px", y: "-69px" },
+          { name: "Ensemble Regression Models", x: "-154px", y: "-38px" },
+          { name: "Time-Series Prediction (LSTM)", x: "-184px", y: "46px" },
+          { name: "Mission-Critical Data Analytics", x: "-154px", y: "77px" }
         ]
       },
       {
@@ -190,19 +210,22 @@ const skillsData = [
         x: "40px",
         y: "-160px",
         subSkills: [
-          { name: "Quantum Algorithms (Grover’s, Shor’s)", x: "20px", y: "-80px" },
-          { name: "Network Flow Optimization", x: "110px", y: "10px" },
-          { name: "Qiskit Library", x: "-80px", y: "-30px" }
+          { name: "Quantum Algorithms (Grover’s, Shor’s)", x: "-96px", y: "-69px" },
+          { name: "Network Flow Optimization", x: "-66px", y: "-38px" },
+          { name: "Qiskit", x: "-96px", y: "46px" }
         ]
       },
       {
-        name: "Programming",
+        name: "Programming & HPC",
         x: "220px",
         y: "120px",
         subSkills: [
-          { name: "Python", x: "-30px", y: "80px" },
-          { name: "C++ / Julia", x: "80px", y: "-10px" },
-          { name: "R / Shell Scripting", x: "10px", y: "-70px" }
+          { name: "Python, MATLAB & Simulink", x: "-184px", y: "-100px" },
+          { name: "C++ / Julia / R", x: "-154px", y: "-69px" },
+          { name: "PETSc & MPI", x: "-184px", y: "-38px" },
+          { name: "JAX & Automatic Differentiation", x: "-154px", y: "46px" },
+          { name: "Git / GitHub & Shell/Bash", x: "-184px", y: "77px" },
+          { name: "HPC & Workflow Automation", x: "-154px", y: "108px" }
         ]
       }
     ]
