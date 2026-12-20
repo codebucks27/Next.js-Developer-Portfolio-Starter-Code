@@ -44,7 +44,7 @@ const About = () => {
         <title>Portfolio | About Page</title>
         <meta
           name="description"
-          content="Professional background of Amin Isazadeh, Ph.D. Candidate in Thermal Sciences."
+          content="Professional background of Amin Isazadeh, Ph.D. in Mechanical Engineering, specializing in multiscale physics, advanced semiconductor packaging, thermal-fluid sciences, and computational engineering."
         />
       </Head>
 
@@ -64,23 +64,27 @@ const About = () => {
               <h2 className='mb-4 text-lg font-bold uppercase'>Biography</h2>
 
               <p className='font-medium text-base leading-relaxed'>
-                I am a Mechanical Engineer and Ph.D. Candidate at Texas A&amp;M University,
-                specializing in the intersection of fundamental thermofluid physics and intelligent,
-                field-aware design. My research addresses the thermal wall and high-heat-flux
-                challenges in next-generation electronics and data centers.
+                I hold a Ph.D. in Mechanical Engineering from Texas A&amp;M University, with doctoral research
+                experience at Intel in advanced semiconductor packaging. My expertise lies at the intersection of
+                multiscale physics, thermal-fluid sciences, computational engineering, and intelligent design,
+                with applications ranging from fundamental physical phenomena to next-generation electronics and
+                energy systems.
               </p>
 
               <p className='font-medium my-4 text-base leading-relaxed'>
-                At the core of my work is ThermoMechanoSensing (TMS), a paradigm that transforms thermal
-                signatures into real-time deformation commands within microchannel heat sinks.
-                I have built a multi-fidelity modeling ladder that enables these smart surfaces to mitigate
-                hotspots while strictly enforcing hydraulic pressure-drop budgets.
+                My doctoral research introduced ThermoMechanoSensing (TMS), a sensing-to-actuation paradigm for
+                adaptive thermal management. At Intel, my research explored capillary-driven flows under extreme
+                confinement and multiscale modeling for semiconductor packaging. Across my research, I integrate
+                analytical, continuum, mesoscale, molecular, and quantum-level modeling with experimental
+                validation, scientific computing, optimization, and artificial intelligence.
               </p>
 
               <p className='font-medium text-base leading-relaxed'>
-                Beyond research, I serve as a Graduate Lecturer at Texas A&amp;M University, integrating
-                computational tools like MATLAB and EES into thermodynamics education.
-                I am dedicated to advancing thermal science through digital twins and adaptive cooling platforms.
+                Beyond research, my experience includes university-level teaching, interdisciplinary
+                collaboration, and the development of computational frameworks and scientific software. I am
+                committed to continuous learning, exploring emerging technologies, and developing innovative
+                engineering solutions that contribute to a more intelligent, energy-efficient, and sustainable
+                future.
               </p>
             </div>
 
