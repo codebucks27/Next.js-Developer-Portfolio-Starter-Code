@@ -33,12 +33,12 @@ export default function Home() {
           
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div>
-              <AnimatedText text="Multiscale Physics for Intelligent Design" className='text-3xl'/>
+              <AnimatedText text="Bridging Physics with Intelligent Design" className='text-3xl'/>
               <div className="w-full h-[4px] bg-zinc-600 mb-6 opacity-50"></div>
             </div>
 
             <p className={`${inter.className} text-medium opacity-80 max-w-xl leading-relaxed mb-2`}>
-              I am a mechanical engineering Ph.D. and former Intel research intern specializing in advanced semiconductor packaging, electronics cooling, and multiscale multiphysics modeling. My work spans quantum and molecular physics, mesoscale interfacial transport, and continuum thermal-fluid systems. By combining analytical and reduced-order modeling, high-fidelity simulations, experiments, and physics-informed machine learning, I develop predictive models and optimization tools for confined capillary flow, conjugate heat transfer, and adaptive thermal management.
+              Driven by a passion for discovery, I hold a Ph.D. in Mechanical Engineering from Texas A&M University, with doctoral research experience at Intel in advanced semiconductor packaging. My expertise spans electronics cooling and multiscale multiphysics, bridging quantum, molecular, mesoscale, and continuum physics through analytical modeling, high-fidelity simulations, experiments, optimization, and artificial intelligence. I am always eager to explore emerging technologies, develop innovative computational tools, and push the boundaries of science and engineering—from fundamental physical phenomena to intelligent and adaptive engineering systems—to help build a more efficient and sustainable future.
             </p>
 
             <div className='flex items-center self-center md:self-start mt-2 gap-6'>
