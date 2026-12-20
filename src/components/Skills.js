@@ -430,12 +430,12 @@ const Pillar = ({ name, categories }) => {
   )
 
   const skillRow = (top) => (
-    <div className={`relative z-30 flex min-h-0 w-full justify-center ${top ? 'items-end' : 'items-start'}`}>
+    <div className={`relative z-10 flex min-h-0 w-full justify-center ${top ? 'items-end' : 'items-start'}`}>
       {expanded && active !== null && (active < 2) === top && (
         <div className='relative grid w-full max-w-[540px] grid-cols-2 gap-1.5'>
           <div
             aria-hidden="true"
-            className='pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[190px] w-[min(100%,320px)] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-red-500/30'
+            className='pointer-events-none absolute left-1/2 top-1/2 -z-10 h-full w-[min(100%,320px)] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-red-500/30'
             style={{ background: 'repeating-radial-gradient(rgba(239,68,68,0.12) 4px, transparent 8px, transparent 35px)' }}
           />
           {categories[active].subSkills.map((skill) => (
